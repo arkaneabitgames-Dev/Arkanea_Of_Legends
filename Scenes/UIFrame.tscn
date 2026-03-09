@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cj6il36sjlqq6"]
+
+[node name="UIFrame" type="ColorRect" unique_id=1497211426]
+custom_minimum_size = Vector2(64, 64)
+offset_right = 64.0
+offset_bottom = 64.0
+color = Color(0, 0, 0, 0.556863)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=560981375]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.443137)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1365506758]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+color = Color(0, 0, 0, 0.670588)

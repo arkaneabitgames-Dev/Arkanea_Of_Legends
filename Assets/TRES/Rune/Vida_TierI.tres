@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemRune" format=3 uid="uid://cvrfjfgbd0fhy"]
+
+[ext_resource type="Texture2D" uid="uid://cnmqmwvgvhvbt" path="res://Assets/Sprites/Runes/Icon34.png" id="1_s172u"]
+[ext_resource type="Script" uid="uid://imus5i26cobh" path="res://Scripts/Data/ItemRune.gd" id="2_ylj8h"]
+
+[resource]
+script = ExtResource("2_ylj8h")
+nome = "Runa de Vida"
+icon = ExtResource("1_s172u")
+description = "Aumenta a Vida do Personagem ao ser craftado"
+min_value = 5
+max_value = 30
+break_min = 0.55
+break_max = 0.61
+base_upgrade_cost = 50
+metadata/_custom_type_script = "uid://imus5i26cobh"

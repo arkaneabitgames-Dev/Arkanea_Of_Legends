@@ -1,0 +1,30 @@
+[gd_resource type="Theme" format=3 uid="uid://clgtw0uaxqw47"]
+
+[ext_resource type="FontFile" uid="uid://cejo7ggyv18qw" path="res://Assets/Fonts/PixelifySans-VariableFont_wght.ttf" id="1_wo3f0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cth56"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.345941, 0.219382, 0.14036, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.54829, 0.363027, 0.247927, 1)
+border_blend = true
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[resource]
+Label/colors/font_color = Color(0.897443, 0.734342, 0.637856, 1)
+Label/font_sizes/font_size = 29
+Label/fonts/font = ExtResource("1_wo3f0")
+Label/styles/normal = SubResource("StyleBoxFlat_cth56")

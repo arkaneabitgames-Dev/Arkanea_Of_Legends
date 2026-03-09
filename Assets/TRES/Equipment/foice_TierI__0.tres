@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemEquipment" format=3 uid="uid://78j15xjcbyuf"]
+
+[ext_resource type="Texture2D" uid="uid://hsk6myhwirl1" path="res://Assets/Sprites/EquipamentosTierI/Arma/sprite-8-13.png" id="1_tjoim"]
+[ext_resource type="Script" uid="uid://br0qtprkd3eud" path="res://Scripts/Data/ItemEquipment.gd" id="2_hs3e2"]
+
+[resource]
+script = ExtResource("2_hs3e2")
+id_animation = 4
+tipo = 2
+main_stat = 3
+secondary_stat_1 = 2
+secondary_stat_2 = 4
+main_min = 20
+main_max = 40
+sec1_min = 5
+sec1_max = 20
+sec2_min = 1
+sec2_max = 5
+upgrade_method = 0
+nome = "Foice Comum"
+icon = ExtResource("1_tjoim")
+metadata/_custom_type_script = "uid://br0qtprkd3eud"

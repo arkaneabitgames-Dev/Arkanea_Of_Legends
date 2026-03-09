@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://cgxqkvpujo1ju"]
+
+[ext_resource type="Script" uid="uid://c7fhqnfkj07iq" path="res://Scripts/SlotItem.gd" id="1_7xj4l"]
+[ext_resource type="PackedScene" uid="uid://cj6il36sjlqq6" path="res://Scenes/UIFrame.tscn" id="1_wq5k2"]
+[ext_resource type="Texture2D" uid="uid://bwdm5eg6mtdj8" path="res://Assets/ButtonBackgrounds/Item-Border-Selected.png" id="3_6hwgg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6hwgg"]
+bg_color = Color(0.0001589185, 0.0001589185, 0.0001589185, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i3tlh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s0pkh"]
+
+[node name="SlotItems" type="Control" unique_id=519700223 node_paths=PackedStringArray("sprite_icon", "label_tier", "label_level_amount", "button_selection", "rarity")]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("1_7xj4l")
+hold_time_drag = 0.4
+hold_time_info = 0.2
+scale_on_drag = 0.6
+sprite_icon = NodePath("UIFrame/ItemIcon")
+label_tier = NodePath("Tier")
+label_level_amount = NodePath("AmountLevel")
+button_selection = NodePath("UIFrame/TextureButton")
+rarity = NodePath("UIFrame/ColorRect")
+
+[node name="UIFrame" parent="." unique_id=1497211426 instance=ExtResource("1_wq5k2")]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="UIFrame" unique_id=1217461409]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(18.892157, 18.892157, 18.892157, 0)
+
+[node name="TextureButton" type="TextureButton" parent="UIFrame" unique_id=1592356148]
+modulate = Color(0.29468244, 0.1313176, 0.043100588, 1)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_6hwgg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ItemIcon" type="TextureRect" parent="UIFrame" unique_id=1725863853]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 11.0
+offset_right = -11.0
+offset_bottom = -11.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AmountLevel" type="Label" parent="." unique_id=1051843554]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -38.0
+offset_top = -32.0
+offset_right = -5.0
+offset_bottom = -4.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/outline_size = 6
+theme_override_constants/shadow_outline_size = 6
+theme_override_styles/normal = SubResource("StyleBoxFlat_6hwgg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i3tlh")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Tier" type="Label" parent="." unique_id=531107144]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -32.0
+offset_right = 29.0
+offset_bottom = -4.0
+grow_vertical = 0
+theme_override_constants/outline_size = 6
+theme_override_constants/shadow_outline_size = 6
+theme_override_styles/normal = SubResource("StyleBoxFlat_6hwgg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_s0pkh")
+horizontal_alignment = 1
+vertical_alignment = 1

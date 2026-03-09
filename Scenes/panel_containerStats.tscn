@@ -1,0 +1,302 @@
+[gd_scene format=3 uid="uid://dpn1q3fn3ppsj"]
+
+[ext_resource type="Theme" uid="uid://b6qopf0ruhlpl" path="res://Assets/UI/new_theme.tres" id="1_jllfh"]
+[ext_resource type="Script" uid="uid://d15f3mhlpmtn5" path="res://Scripts/ItemInfoPanel.gd" id="2_0mijp"]
+[ext_resource type="Theme" uid="uid://clgtw0uaxqw47" path="res://Assets/UI/otherCardMenu.tres" id="2_hdber"]
+[ext_resource type="Texture2D" uid="uid://bptfpav1p65ih" path="res://Assets/iconsInterfaces/IconStats/fc634.png" id="4_0mijp"]
+[ext_resource type="Texture2D" uid="uid://2qr57y7wgxrb" path="res://Assets/iconsInterfaces/IconStats/fc633.png" id="5_c4ddp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fad4t"]
+bg_color = Color(0.57254905, 0.28235295, 0.12156863, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.29468244, 0.1313176, 0.043100588, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lm8ku"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fad4t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hdber"]
+content_margin_left = 5.0
+content_margin_top = 2.0
+content_margin_right = 5.0
+content_margin_bottom = 2.0
+bg_color = Color(0.8421249, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.171307, 0.0992519, 0.0541863, 1)
+border_blend = true
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+expand_margin_left = 2.0
+expand_margin_top = 3.0
+expand_margin_right = 2.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mijp"]
+content_margin_left = 5.0
+content_margin_top = 2.0
+content_margin_right = 5.0
+content_margin_bottom = 2.0
+bg_color = Color(0.10980392, 0.18039216, 0.5137255, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.171307, 0.0992519, 0.0541863, 1)
+border_blend = true
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+expand_margin_left = 2.0
+expand_margin_top = 3.0
+expand_margin_right = 2.0
+expand_margin_bottom = 3.0
+
+[node name="PanelContainer" type="Control" unique_id=1733010244 node_paths=PackedStringArray("label_name", "label_tier", "label_level", "label_hash", "label_power", "stats_container", "label_creator", "btn_upgrade", "btn_use", "btn_equip", "btn_sell", "btn_lock", "btn_close")]
+layout_mode = 3
+anchors_preset = 0
+size_flags_vertical = 2
+theme = ExtResource("1_jllfh")
+script = ExtResource("2_0mijp")
+label_name = NodePath("TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/ItemNameLabel")
+label_tier = NodePath("TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer/TierLabel")
+label_level = NodePath("TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer/Level")
+label_hash = NodePath("TabContainer/VBoxContainer/Control/VBoxContainer/label_hash")
+label_power = NodePath("TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer/Power")
+stats_container = NodePath("TabContainer/VBoxContainer/Control/VBoxContainer/ColorRect/GridContainer")
+label_creator = NodePath("TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/CreaterName")
+btn_upgrade = NodePath("TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer/ButtonUpgrade")
+btn_use = NodePath("TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer/ButtonUse")
+btn_equip = NodePath("TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer/ButtonEquip")
+btn_sell = NodePath("TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer/ButtonSell")
+btn_lock = NodePath("TabContainer/VBoxContainer/Label/ButtonLock")
+btn_close = NodePath("TabContainer/VBoxContainer/Label/ButtonClose")
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=622953200]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -346.0
+offset_right = 346.0
+offset_bottom = 361.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_fad4t")
+current_tab = 0
+tabs_visible = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer" unique_id=1904973833]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="Label" type="Label" parent="TabContainer/VBoxContainer" unique_id=2105371477]
+layout_mode = 2
+theme = ExtResource("2_hdber")
+text = "Informações"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonLock" type="Button" parent="TabContainer/VBoxContainer/Label" unique_id=1038248084]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -23.0
+offset_right = 48.0
+offset_bottom = 23.0
+grow_vertical = 2
+size_flags_horizontal = 3
+text = "Bloquear"
+
+[node name="ButtonClose" type="Button" parent="TabContainer/VBoxContainer/Label" unique_id=1666560489]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -23.0
+offset_bottom = 23.0
+grow_horizontal = 0
+grow_vertical = 2
+size_flags_horizontal = 3
+text = "x"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/VBoxContainer" unique_id=1768999355]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="TabContainer/VBoxContainer/HBoxContainer" unique_id=1583041993]
+layout_mode = 2
+theme_override_constants/separation = 12
+theme_override_styles/separator = SubResource("StyleBoxEmpty_lm8ku")
+
+[node name="IconItem" type="TextureRect" parent="TabContainer/VBoxContainer/HBoxContainer" unique_id=198477061]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+expand_mode = 1
+
+[node name="VSeparator2" type="VSeparator" parent="TabContainer/VBoxContainer/HBoxContainer" unique_id=412255604]
+layout_mode = 2
+theme_override_constants/separation = 12
+theme_override_styles/separator = SubResource("StyleBoxEmpty_fad4t")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/VBoxContainer/HBoxContainer" unique_id=444428552]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=432868461]
+layout_mode = 2
+
+[node name="ItemNameLabel" type="Label" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2" unique_id=926599147]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14000678, 0.04793255, 0.010618793, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 28
+text = "Nome do Item"
+vertical_alignment = 1
+uppercase = true
+
+[node name="VSeparator2" type="VSeparator" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2" unique_id=437932503]
+layout_mode = 2
+theme_override_constants/separation = 12
+theme_override_styles/separator = SubResource("StyleBoxEmpty_fad4t")
+
+[node name="CreaterName" type="Label" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2" unique_id=2012896628]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.16862746, 1, 0.6156863, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.16862746, 1, 0.6156863, 1)
+theme_override_constants/line_spacing = 3
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 1
+theme_override_font_sizes/font_size = 21
+vertical_alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=460886000]
+layout_mode = 2
+
+[node name="TierLabel" type="Label" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1394761924]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9955451, 0.9878412, 0.9834227, 1)
+text = "Tier"
+
+[node name="VSeparator2" type="VSeparator" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=333942455]
+layout_mode = 2
+theme_override_constants/separation = 12
+theme_override_styles/separator = SubResource("StyleBoxEmpty_fad4t")
+
+[node name="Level" type="Label" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=380362196]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9955451, 0.9878412, 0.9834227, 1)
+text = "LevelOrAmount"
+vertical_alignment = 1
+
+[node name="VSeparator3" type="VSeparator" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1043924863]
+layout_mode = 2
+theme_override_constants/separation = 12
+theme_override_styles/separator = SubResource("StyleBoxEmpty_fad4t")
+
+[node name="Power" type="Label" parent="TabContainer/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1366323195]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9955451, 0.9878412, 0.9834227, 1)
+text = "PowerItem"
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="TabContainer/VBoxContainer" unique_id=175246963]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/VBoxContainer/Control" unique_id=1489747528]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 3.0
+offset_right = 1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="TabContainer/VBoxContainer/Control/VBoxContainer" unique_id=504744809]
+custom_minimum_size = Vector2(473, 150)
+layout_mode = 2
+color = Color(0.99511653, 0.9070616, 0.7218601, 1)
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/VBoxContainer/Control/VBoxContainer/ColorRect" unique_id=1766982462]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 15.0
+offset_right = -5.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/VBoxContainer/Control/VBoxContainer" unique_id=1004233243]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 19
+
+[node name="ButtonSell" type="Button" parent="TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer" unique_id=1836056155]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_hdber")
+icon = ExtResource("4_0mijp")
+autowrap_mode = 2
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="ButtonUse" type="Button" parent="TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer" unique_id=38762691]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Usar"
+
+[node name="ButtonUpgrade" type="Button" parent="TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer" unique_id=1469690140]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("5_c4ddp")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="ButtonEquip" type="Button" parent="TabContainer/VBoxContainer/Control/VBoxContainer/HBoxContainer" unique_id=195927750]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_0mijp")
+text = "Equipar"
+
+[node name="label_hash" type="Label" parent="TabContainer/VBoxContainer/Control/VBoxContainer" unique_id=29977579]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "asfagsas"
+horizontal_alignment = 1

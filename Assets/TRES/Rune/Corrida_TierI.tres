@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemRune" format=3 uid="uid://dgmue2sh0l8k5"]
+
+[ext_resource type="Script" uid="uid://imus5i26cobh" path="res://Scripts/Data/ItemRune.gd" id="1_3nhy0"]
+[ext_resource type="Texture2D" uid="uid://dvb8yysgc1yd0" path="res://Assets/Sprites/Runes/Icon36.png" id="1_eanfv"]
+
+[resource]
+script = ExtResource("1_3nhy0")
+nome = "Runa de Corrida"
+icon = ExtResource("1_eanfv")
+description = "Aumenta a velocidade do jogador"
+effect_stat = 4
+min_value = 5
+max_value = 21
+break_min = 0.72
+break_max = 0.85
+base_upgrade_cost = 50
+metadata/_custom_type_script = "uid://imus5i26cobh"

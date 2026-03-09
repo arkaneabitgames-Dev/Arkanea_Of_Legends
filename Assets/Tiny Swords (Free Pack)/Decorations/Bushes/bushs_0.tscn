@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3 uid="uid://byoay305v5x8l"]
+
+[ext_resource type="Texture2D" uid="uid://2m6le1wwlfj3" path="res://Assets/Tiny Swords (Free Pack)/Tiny Swords (Free Pack)/Decorations/Bushes/Bushe1.png" id="1_n3giw"]
+[ext_resource type="Texture2D" uid="uid://bvfsbxhje56s2" path="res://Assets/Tiny Swords (Free Pack)/Tiny Swords (Free Pack)/Decorations/Bushes/Bushe2.png" id="2_qvnvx"]
+[ext_resource type="Texture2D" uid="uid://cme1bballym28" path="res://Assets/Tiny Swords (Free Pack)/Tiny Swords (Free Pack)/Decorations/Bushes/Bushe3.png" id="3_w7fsp"]
+[ext_resource type="Texture2D" uid="uid://s2om0yayh443" path="res://Assets/Tiny Swords (Free Pack)/Tiny Swords (Free Pack)/Decorations/Bushes/Bushe4.png" id="4_bd6bv"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pr7eq"]
+texture = ExtResource("1_n3giw")
+texture_region_size = Vector2i(32, 32)
+0:0/size_in_atlas = Vector2i(4, 4)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kj26j"]
+texture = ExtResource("2_qvnvx")
+texture_region_size = Vector2i(32, 32)
+0:0/size_in_atlas = Vector2i(4, 4)
+0:0/0 = 0
+4:0/size_in_atlas = Vector2i(4, 4)
+4:0/0 = 0
+8:0/size_in_atlas = Vector2i(4, 4)
+8:0/0 = 0
+12:0/size_in_atlas = Vector2i(4, 4)
+12:0/0 = 0
+16:0/size_in_atlas = Vector2i(4, 4)
+16:0/0 = 0
+20:0/size_in_atlas = Vector2i(4, 4)
+20:0/0 = 0
+24:0/size_in_atlas = Vector2i(4, 4)
+24:0/0 = 0
+28:0/size_in_atlas = Vector2i(4, 4)
+28:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4vq61"]
+texture = ExtResource("3_w7fsp")
+texture_region_size = Vector2i(32, 32)
+0:0/size_in_atlas = Vector2i(4, 4)
+0:0/animation_speed = 0.8
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0lpah"]
+texture = ExtResource("4_bd6bv")
+texture_region_size = Vector2i(32, 32)
+0:0/size_in_atlas = Vector2i(4, 4)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_rl4y0"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_pr7eq")
+sources/1 = SubResource("TileSetAtlasSource_kj26j")
+sources/2 = SubResource("TileSetAtlasSource_4vq61")
+sources/3 = SubResource("TileSetAtlasSource_0lpah")
+
+[node name="bushs0" type="TileMapLayer"]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 1, 0, 0, 0, 0, 0, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 255, 255, 255, 255, 2, 0, 0, 0, 0, 0, 0, 0)
+tile_set = SubResource("TileSet_rl4y0")

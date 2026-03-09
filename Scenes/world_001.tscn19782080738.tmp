@@ -1,0 +1,1502 @@
+[gd_scene format=3 uid="uid://b570la4kml1mp"]
+
+[ext_resource type="Theme" uid="uid://b6qopf0ruhlpl" path="res://Assets/UI/new_theme.tres" id="1_3evd1"]
+[ext_resource type="Script" uid="uid://rd7ggtt12prj" path="res://Scripts/buttonsFunctions.gd" id="2_2id1o"]
+[ext_resource type="Texture2D" uid="uid://cprea76pk8yu2" path="res://Assets/iconsInterfaces/bag.png" id="2_53hbh"]
+[ext_resource type="Texture2D" uid="uid://bwdm5eg6mtdj8" path="res://Assets/ButtonBackgrounds/Item-Border-Selected.png" id="2_dv4q8"]
+[ext_resource type="Texture2D" uid="uid://p3l11rrpq611" path="res://icon.svg" id="2_o34vl"]
+[ext_resource type="Texture2D" uid="uid://ceini8yaxmhn3" path="res://Assets/iconsInterfaces/perfil.png" id="3_2id1o"]
+[ext_resource type="Theme" uid="uid://clgtw0uaxqw47" path="res://Assets/UI/otherCardMenu.tres" id="4_2h2of"]
+[ext_resource type="Texture2D" uid="uid://bff6mom6hs3ks" path="res://Assets/iconsInterfaces/ying.png" id="4_glwdr"]
+[ext_resource type="Texture2D" uid="uid://c4j2p4qoy58ti" path="res://Assets/iconsInterfaces/menu.png" id="5_a1u0c"]
+[ext_resource type="PackedScene" uid="uid://cgxqkvpujo1ju" path="res://Scenes/slot_items.tscn" id="5_vsic0"]
+[ext_resource type="Texture2D" uid="uid://cqdt557aqa0jx" path="res://Assets/iconsInterfaces/enginer.png" id="7_2w2hg"]
+[ext_resource type="Script" uid="uid://cxwgaj7ugvkjv" path="res://Scripts/inventory.gd" id="8_217k3"]
+[ext_resource type="Texture2D" uid="uid://f5d37o5xy24p" path="res://Assets/iconsInterfaces/shop.png" id="8_b0hoa"]
+[ext_resource type="FontFile" uid="uid://cejo7ggyv18qw" path="res://Assets/Fonts/PixelifySans-VariableFont_wght.ttf" id="8_glwdr"]
+[ext_resource type="Texture2D" uid="uid://dy08h6oboii1a" path="res://Assets/iconsInterfaces/LeaderBoard.png" id="8_j7bdg"]
+[ext_resource type="Texture2D" uid="uid://btpt45xt5w5y1" path="res://Assets/iconsInterfaces/Guild.png" id="9_2h2of"]
+[ext_resource type="Texture2D" uid="uid://c11q2td62xodn" path="res://Assets/iconsInterfaces/balance.png" id="9_7le6w"]
+[ext_resource type="PackedScene" uid="uid://dpn1q3fn3ppsj" path="res://Scenes/panel_containerStats.tscn" id="9_lm8ku"]
+[ext_resource type="Texture2D" uid="uid://miijxdyh3n3c" path="res://Assets/iconsInterfaces/Quest.png" id="10_vsic0"]
+[ext_resource type="Script" uid="uid://b3prpquq5dp4t" path="res://Scenes/teste.gd" id="11_fad4t"]
+[ext_resource type="Texture2D" uid="uid://nw7k6e21hka3" path="res://Assets/iconsInterfaces/Gift.png" id="11_kn7uc"]
+[ext_resource type="Texture2D" uid="uid://vnkrwndcov8r" path="res://Assets/iconsInterfaces/Pass.png" id="12_bl58m"]
+[ext_resource type="Texture2D" uid="uid://c5ktgi70x05vw" path="res://Assets/iconsInterfaces/Mission.png" id="13_o34vl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vsic0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2h2of"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a1u0c"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0, 0, 0, 0.686275)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j7bdg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vsic0"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+draw_center = false
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_kn7uc"]
+content_margin_left = 4.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+color = Color(0.345941, 0.219382, 0.14036, 1)
+
+[node name="World001" type="Node2D" unique_id=1939208313]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2001417158]
+offset_left = -597.0
+offset_top = -231.0
+offset_right = 1531.0
+offset_bottom = 2204.0
+color = Color(0.15294118, 0.69803923, 0.2509804, 1)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=14933565]
+
+[node name="CharacterPerfile" type="Control" parent="CanvasLayer" unique_id=686770359]
+custom_minimum_size = Vector2(125, 125)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 21.0
+offset_top = 21.0
+offset_right = 91.0
+offset_bottom = 91.0
+
+[node name="Background" type="ColorRect" parent="CanvasLayer/CharacterPerfile" unique_id=1341129581]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.11174, 0.0585734, 0.0267252, 1)
+
+[node name="Avatar" type="TextureRect" parent="CanvasLayer/CharacterPerfile" unique_id=2105560450]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = -7.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_o34vl")
+expand_mode = 1
+
+[node name="BorderMoldule" type="TextureButton" parent="CanvasLayer/CharacterPerfile" unique_id=490832674]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("2_dv4q8")
+stretch_mode = 0
+
+[node name="MSG" type="Control" parent="CanvasLayer" unique_id=362272133]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -515.0
+offset_top = -733.0
+offset_right = -50.591553
+offset_bottom = -472.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Panel" type="Panel" parent="CanvasLayer/MSG" unique_id=1956288128]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_vsic0")
+
+[node name="Interfaces" type="Control" parent="CanvasLayer" unique_id=799776518 node_paths=PackedStringArray("bag_button", "perfil_button", "changedAtk_button", "cooldown_bar", "Timere", "cooldown_label", "Menu_button", "MenuPrincipal", "MenuQuest", "MissionButton", "MenuShop", "MenuConfig", "ConfigButton", "MenuBag")]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -482.0
+offset_top = -218.0
+offset_right = 482.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_3evd1")
+script = ExtResource("2_2id1o")
+bag_button = NodePath("HBoxContainer/bag_button")
+perfil_button = NodePath("HBoxContainer/perfil_button")
+changedAtk_button = NodePath("HBoxContainer/changedAtk_button")
+cooldown_bar = NodePath("HBoxContainer/changedAtk_button/TimeChangedAtk")
+Timere = NodePath("HBoxContainer/changedAtk_button/TimeChangedAtk/Timere")
+cooldown_label = NodePath("HBoxContainer/changedAtk_button/TimeChangedAtk/Crome")
+Menu_button = NodePath("HBoxContainer/Menu_button")
+MenuPrincipal = NodePath("HBoxContainer/Menu_button/PanelContainer")
+MenuQuest = NodePath("HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest/Quest")
+MissionButton = NodePath("HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest")
+MenuShop = NodePath("HBoxContainer/Menu_button/PanelContainer/MenuOficial/Shop/Shop")
+MenuConfig = NodePath("HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign")
+ConfigButton = NodePath("HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config")
+MenuBag = NodePath("HBoxContainer/bag_button/VBoxContainer/inventoryBag")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Interfaces" unique_id=1763287536]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -385.0
+offset_top = -185.0
+offset_right = 385.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="bag_button" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer" unique_id=154442355]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("2_53hbh")
+icon_alignment = 1
+expand_icon = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button" unique_id=885432369]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 2.397
+anchor_right = 2.634
+offset_left = -352.535
+offset_top = -975.0
+offset_right = 312.72998
+offset_bottom = -139.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="inventoryBag" type="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer" unique_id=746385048]
+visible = false
+texture_filter = 1
+custom_minimum_size = Vector2(690, 488)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_2h2of")
+
+[node name="TabContainer" type="TabContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag" unique_id=1884135375]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+tab_alignment = 1
+current_tab = 0
+tabs_position = 1
+clip_tabs = false
+all_tabs_in_front = true
+
+[node name="Equipamentos e Porções" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer" unique_id=903282877]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções" unique_id=1335190202]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="title" type="Label" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer" unique_id=23890312]
+layout_mode = 2
+theme = ExtResource("4_2h2of")
+text = "Inventário"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer" unique_id=1111754208]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_3evd1")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control" unique_id=1280255822]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_right = -47.375977
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="GridContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer" unique_id=1073291594]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 8
+script = ExtResource("8_217k3")
+
+[node name="SlotItems" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=519700223 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems9" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=614751485 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems2" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1010935238 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems3" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=794281091 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems4" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1745957748 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems5" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=976159852 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems6" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1793907843 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems7" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1330772609 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems8" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1393492441 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems10" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1412431396 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems11" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1827445507 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems12" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1466590271 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems13" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=326106480 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems14" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=822720500 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems15" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1955661858 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems16" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1745470297 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems17" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=326380855 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems18" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=722191614 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems19" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=325984465 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems20" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2092925119 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems21" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=612653024 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems22" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1910825480 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems23" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=192634534 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems24" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=18744812 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems25" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=752185022 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems26" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1780821956 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems27" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1812840315 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems28" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1722904685 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems29" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1069401649 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems30" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=318221979 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems31" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1769877951 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems32" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1189718579 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems33" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2065392703 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems34" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1414972227 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems35" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1769969548 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems36" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1380657050 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems37" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=348121427 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems38" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=240584091 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems39" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=992194309 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems40" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1229160908 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems41" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1045337139 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems42" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=870596114 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems43" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1091706490 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems44" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=82020162 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems45" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=256843276 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems46" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=802528915 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems47" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1937539453 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems48" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1187947217 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems49" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=129995264 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems50" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2104253017 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems51" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1302316391 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems52" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=389452158 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems53" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1568130047 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems54" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1778099810 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems55" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1235943714 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems56" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=187021793 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems57" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=504855981 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems58" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=151742611 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems59" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=231680464 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems60" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=114485899 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems61" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1265663919 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems62" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2004132641 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems63" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1493514633 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems64" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=393072910 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems65" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=333921192 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems66" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=341816415 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems67" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=528359870 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems68" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=821485596 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems69" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=262122832 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems70" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=604285579 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems71" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1781391055 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems72" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=966007226 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Runas" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer" unique_id=383347577]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas" unique_id=2087644981]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="title" type="Label" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer" unique_id=2129395599]
+layout_mode = 2
+theme = ExtResource("4_2h2of")
+text = "Inventário"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer" unique_id=1846434893]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_3evd1")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control" unique_id=2047499142]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_right = -47.375977
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="GridContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer" unique_id=1159278471]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 8
+script = ExtResource("8_217k3")
+inventory_type = 1
+
+[node name="SlotItems" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1185929519 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems9" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1246361493 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems2" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=806840098 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems3" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1844761246 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems4" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1379579557 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems5" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=838762640 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems6" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1712737566 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems7" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1486179968 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems8" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1835718548 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems10" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1493279720 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems11" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1665542329 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems12" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1945712300 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems13" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2117398760 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems14" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1825794348 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems15" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=149681049 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems16" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=9152239 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems17" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=530847850 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems18" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1911128745 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems19" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=902454318 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems20" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1729015129 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems21" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1231493823 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems22" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1324729172 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems23" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=979568141 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems24" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2103408076 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems25" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1335116243 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems26" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=670192839 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems27" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=747505347 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems28" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1405207743 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems29" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2023249662 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems30" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1605668737 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems31" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1945953065 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems32" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=68680021 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems33" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=822896633 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems34" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=915828487 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems35" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1390396211 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems36" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2142760678 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems37" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1977524240 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems38" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=826512510 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems39" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1772712683 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems40" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=601431858 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems41" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=621811106 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems42" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1974635115 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems43" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=631782086 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems44" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1983077975 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems45" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1939253466 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems46" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=782704212 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems47" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=8024341 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems48" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=975884771 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems49" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2143170979 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems50" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1746024413 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems51" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=260276293 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems52" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1786961247 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems53" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1229955142 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems54" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=805476552 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems55" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1154672874 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems56" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1297734665 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems57" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1223074302 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems58" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2000587646 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems59" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=756668888 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems60" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2104269731 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems61" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1580648433 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems62" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=804551697 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems63" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1835419924 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems64" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=235729124 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems65" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=958637083 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems66" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1891947666 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems67" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=585975098 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems68" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=789365328 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems69" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1701105855 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems70" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=224974998 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems71" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1721622156 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems72" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=255648563 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Companheiros" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer" unique_id=2099660639]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros" unique_id=660736631]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="title" type="Label" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer" unique_id=1295779378]
+layout_mode = 2
+theme = ExtResource("4_2h2of")
+text = "Inventário"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer" unique_id=2106444256]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_3evd1")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control" unique_id=1508925592]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_right = -47.375977
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="GridContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer" unique_id=2078149318]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 8
+script = ExtResource("8_217k3")
+inventory_type = 2
+
+[node name="SlotItems" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=662678662 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems9" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=794965869 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems2" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=638178853 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems3" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1712531304 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems4" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=467252877 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems5" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=997438372 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems6" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1843248292 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems7" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1314174447 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems8" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1249949956 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems10" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=479706955 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems11" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=321902334 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems12" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=641140748 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems13" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1267548661 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems14" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1092649938 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems15" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=482906281 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems16" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2053143494 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems17" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=502454807 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems18" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2033446358 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems19" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=500986906 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems20" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=683674534 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems21" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=253076464 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems22" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=604824491 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems23" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1863471099 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems24" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1723457876 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems25" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1727874957 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems26" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1737115725 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems27" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1996506277 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems28" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2097704242 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems29" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1910813025 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems30" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1728895401 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems31" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=341336924 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems32" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=880213629 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems33" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1325681192 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems34" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1098375897 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems35" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1266492354 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems36" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=575901034 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems37" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=715249604 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems38" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=920991237 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems39" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1117474574 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems40" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1299348532 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems41" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2036816858 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems42" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1338770178 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems43" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=283933971 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems44" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1790437981 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems45" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=384077257 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems46" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1561888990 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems47" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1712487768 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems48" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=510111442 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems49" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=504653 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems50" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=225019114 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems51" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1192645301 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems52" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=357672046 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems53" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1739420259 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems54" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1792914404 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems55" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=718744435 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems56" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=148027707 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems57" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1955247429 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems58" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=389896452 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems59" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2032826466 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems60" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1778918975 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems61" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2082998229 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems62" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1554007875 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems63" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1793668341 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems64" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=725250716 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems65" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=193019511 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems66" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=381535220 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems67" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1910462362 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems68" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=630967070 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems69" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=6414263 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems70" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1351123225 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems71" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1735184720 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems72" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer/inventoryBag/TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=213924014 instance=ExtResource("5_vsic0")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/bag_button/VBoxContainer" unique_id=1733010244 instance=ExtResource("9_lm8ku")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 1
+
+[node name="perfil_button" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer" unique_id=969295600]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("3_2id1o")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("11_fad4t")
+
+[node name="changedAtk_button" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer" unique_id=974576797]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("4_glwdr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="TimeChangedAtk" type="ProgressBar" parent="CanvasLayer/Interfaces/HBoxContainer/changedAtk_button" unique_id=611993549]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("8_glwdr")
+theme_override_font_sizes/font_size = 37
+theme_override_styles/fill = SubResource("StyleBoxFlat_a1u0c")
+max_value = 60.0
+value = 60.0
+allow_greater = true
+fill_mode = 3
+show_percentage = false
+
+[node name="Timere" type="Timer" parent="CanvasLayer/Interfaces/HBoxContainer/changedAtk_button/TimeChangedAtk" unique_id=1391297983]
+wait_time = 60.0
+
+[node name="Crome" type="Label" parent="CanvasLayer/Interfaces/HBoxContainer/changedAtk_button/TimeChangedAtk" unique_id=446153008]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 7
+theme_override_font_sizes/font_size = 49
+text = "00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu_button" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer" unique_id=1947303162]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+action_mode = 0
+icon = ExtResource("5_a1u0c")
+icon_alignment = 1
+expand_icon = true
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button" unique_id=262318340]
+visible = false
+layout_mode = 0
+offset_left = -316.0
+offset_top = -97.0
+offset_right = 133.0
+offset_bottom = -12.0
+
+[node name="MenuOficial" type="GridContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer" unique_id=1313533946]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 16
+columns = 5
+
+[node name="Config" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial" unique_id=2132464264]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+icon = ExtResource("7_2w2hg")
+icon_alignment = 1
+expand_icon = true
+
+[node name="settign" type="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config" unique_id=1757741826]
+visible = false
+layout_mode = 0
+offset_left = -172.0
+offset_top = -944.0
+offset_right = 410.0
+offset_bottom = -26.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_j7bdg")
+metadata/_edit_use_anchors_ = true
+
+[node name="TabContainer" type="TabContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign" unique_id=2119516346]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+tab_alignment = 1
+current_tab = 0
+tabs_position = 1
+
+[node name="Recursos" type="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer" unique_id=251888650]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos" unique_id=64148893]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="title" type="Label" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos/VBoxContainer" unique_id=1047150368]
+layout_mode = 2
+theme = ExtResource("4_2h2of")
+text = "Configuração de Jogo"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos/VBoxContainer/title" unique_id=2071974357]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -265.0
+offset_top = 19.0
+offset_right = 265.0
+offset_bottom = 431.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_3evd1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos/VBoxContainer/title/Control" unique_id=1821189194]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 6
+
+[node name="Label2" type="Label" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos/VBoxContainer/title/Control/VBoxContainer" unique_id=1283050874]
+layout_mode = 2
+theme = ExtResource("1_3evd1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsic0")
+text = "Som"
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos/VBoxContainer/title/Control/VBoxContainer" unique_id=1445541145]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer/Recursos/VBoxContainer/title/Control/VBoxContainer" unique_id=1669448050]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_kn7uc")
+
+[node name="Minha Conta" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Config/settign/TabContainer" unique_id=1505522741]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Leaderboard" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial" unique_id=2071123198]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+tooltip_text = "Em breve"
+disabled = true
+icon = ExtResource("8_j7bdg")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Guild" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial" unique_id=1622482498]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+tooltip_text = "Em Breve"
+disabled = true
+icon = ExtResource("9_2h2of")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Quest" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial" unique_id=449467583]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+icon = ExtResource("10_vsic0")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Quest" type="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest" unique_id=1570078759]
+visible = false
+layout_mode = 0
+offset_left = -95.0
+offset_top = -98.0
+offset_right = 173.0
+offset_bottom = -10.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest/Quest" unique_id=1333618640]
+layout_mode = 2
+theme_override_constants/separation = 9
+
+[node name="GiftCode" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest/Quest/HBoxContainer" unique_id=506357552]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("11_kn7uc")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Pass" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest/Quest/HBoxContainer" unique_id=345480510]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("12_bl58m")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Mission" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Quest/Quest/HBoxContainer" unique_id=1683641152]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("13_o34vl")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Shop" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial" unique_id=436501045]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+tooltip_text = "Em Breve"
+disabled = true
+icon = ExtResource("8_b0hoa")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Shop" type="PanelContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Shop" unique_id=229200879]
+visible = false
+layout_mode = 0
+offset_left = -105.0
+offset_top = -97.0
+offset_right = 79.0
+offset_bottom = -12.0
+
+[node name="HBoxContainer" type="GridContainer" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Shop/Shop" unique_id=20209230]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="Button5" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Shop/Shop/HBoxContainer" unique_id=1048626311]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+disabled = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Interfaces/HBoxContainer/Menu_button/PanelContainer/MenuOficial/Shop/Shop/HBoxContainer" unique_id=1461412975]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+disabled = true
+icon = ExtResource("9_7le6w")
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="CanvasLayer/Interfaces/HBoxContainer/perfil_button" to="CanvasLayer/Interfaces/HBoxContainer/perfil_button" method="_on_pressed"]

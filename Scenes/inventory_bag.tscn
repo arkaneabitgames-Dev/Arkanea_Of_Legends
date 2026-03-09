@@ -1,0 +1,1040 @@
+[gd_scene format=3 uid="uid://bdyw5o7j8v4ri"]
+
+[ext_resource type="Theme" uid="uid://clgtw0uaxqw47" path="res://Assets/UI/otherCardMenu.tres" id="1_alc7i"]
+[ext_resource type="Theme" uid="uid://b6qopf0ruhlpl" path="res://Assets/UI/new_theme.tres" id="2_1d1o6"]
+[ext_resource type="PackedScene" uid="uid://cgxqkvpujo1ju" path="res://Scenes/slot_items.tscn" id="3_3rt0j"]
+[ext_resource type="Script" uid="uid://cxwgaj7ugvkjv" path="res://Scripts/inventory.gd" id="4_n7yop"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2h2of"]
+
+[node name="inventoryBag" type="PanelContainer" unique_id=1404526838]
+visible = false
+texture_filter = 1
+anchors_preset = -1
+anchor_left = 2.3240001
+anchor_top = 1.0
+anchor_right = 2.3240001
+anchor_bottom = 1.0
+offset_left = -336.84406
+offset_top = -1126.0
+offset_right = 353.15594
+offset_bottom = -638.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_2h2of")
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=1892848922]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+tab_alignment = 1
+current_tab = 0
+tabs_position = 1
+clip_tabs = false
+all_tabs_in_front = true
+
+[node name="Equipamentos e Porções" type="Control" parent="TabContainer" unique_id=2055128093]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Equipamentos e Porções" unique_id=843308152]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="title" type="Label" parent="TabContainer/Equipamentos e Porções/VBoxContainer" unique_id=809394294]
+layout_mode = 2
+theme = ExtResource("1_alc7i")
+text = "Inventário"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="TabContainer/Equipamentos e Porções/VBoxContainer" unique_id=454858326]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_1d1o6")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control" unique_id=923516561]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_right = -47.375977
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="GridContainer" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer" unique_id=1247256833]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 8
+
+[node name="SlotItems" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=519700223 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems9" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=962031589 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems2" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1534854816 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems3" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=79276318 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems4" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1479366967 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems5" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=964877627 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems6" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1934773079 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems7" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1521076374 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems8" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1135712067 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems10" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=74066447 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems11" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1410612261 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems12" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1401716673 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems13" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=33170087 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems14" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1555845606 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems15" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1666984657 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems16" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=80275153 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems17" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1539694180 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems18" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1141588376 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems19" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=575857968 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems20" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=281641049 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems21" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1434484650 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems22" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1272983799 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems23" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1585754725 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems24" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=276990390 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems25" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1761115023 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems26" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=901480779 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems27" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2025598231 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems28" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=230944952 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems29" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1304923604 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems30" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=229860108 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems31" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=5943225 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems32" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=986096047 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems33" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=871707305 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems34" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=930737797 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems35" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1549838802 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems36" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1499579326 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems37" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=949245362 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems38" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=74641804 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems39" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=929789604 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems40" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1573758064 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems41" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1157681955 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems42" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=642815258 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems43" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=279932064 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems44" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1321889729 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems45" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1533381684 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems46" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1678132941 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems47" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1701130234 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems48" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=961751360 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems49" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1629966546 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems50" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1076703223 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems51" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1475475869 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems52" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=173662331 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems53" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=106185835 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems54" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2077172079 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems55" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1169149637 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems56" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1360312312 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems57" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2082053134 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems58" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=312255906 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems59" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1052697883 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems60" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=684683957 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems61" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=130808450 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems62" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1873284905 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems63" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=312814578 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems64" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1526680938 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems65" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2053044806 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems66" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=52589604 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems67" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1438437617 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems68" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1631998524 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems69" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1501723252 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems70" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=516766692 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems71" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1843442636 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems72" parent="TabContainer/Equipamentos e Porções/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1031734093 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Runas" type="Control" parent="TabContainer" unique_id=707178044]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Runas" unique_id=1166959663]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="title" type="Label" parent="TabContainer/Runas/VBoxContainer" unique_id=407787662]
+layout_mode = 2
+theme = ExtResource("1_alc7i")
+text = "Inventário"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="TabContainer/Runas/VBoxContainer" unique_id=1001948315]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_1d1o6")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Runas/VBoxContainer/Control" unique_id=217885830]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_right = -47.375977
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="GridContainer" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer" unique_id=718140173]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 8
+script = ExtResource("4_n7yop")
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+
+[node name="SlotItems" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=99289881 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems9" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=868535463 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems2" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1744829291 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems3" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=70845977 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems4" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=188356381 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems5" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1064213653 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems6" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1728204546 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems7" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=669689630 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems8" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=172352179 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems10" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=839457290 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems11" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1670059759 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems12" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=504582598 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems13" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1149123376 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems14" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=460101462 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems15" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=853342368 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems16" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=512047350 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems17" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1981404059 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems18" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=189351921 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems19" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1686174754 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems20" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1846856431 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems21" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=275519522 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems22" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1908000709 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems23" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=113993666 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems24" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1972075758 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems25" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1905835511 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems26" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=657723278 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems27" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1952494404 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems28" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1085493777 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems29" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2057851172 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems30" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1029722641 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems31" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=583564632 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems32" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=152234853 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems33" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1264612831 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems34" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1349512102 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems35" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=673769605 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems36" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=940466010 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems37" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=208857772 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems38" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1670380067 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems39" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=527396244 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems40" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=902369260 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems41" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=570473746 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems42" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2108813278 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems43" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=274470675 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems44" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=33651139 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems45" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=417572148 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems46" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=655031882 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems47" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1551570092 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems48" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=490237519 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems49" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1106868810 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems50" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=684962790 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems51" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1902589041 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems52" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=887241592 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems53" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=210823388 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems54" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1388578412 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems55" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=941687665 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems56" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=147722924 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems57" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=928716008 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems58" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=164805715 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems59" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1726271463 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems60" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=61845178 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems61" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1035522768 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems62" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=863164291 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems63" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2112882169 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems64" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=506313695 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems65" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1909436349 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems66" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1624402252 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems67" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=214387567 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems68" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=845525011 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems69" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1254822077 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems70" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=26217211 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems71" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1593296548 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems72" parent="TabContainer/Runas/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1334691249 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Companheiros" type="Control" parent="TabContainer" unique_id=1784844052]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Companheiros" unique_id=1073252552]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="title" type="Label" parent="TabContainer/Companheiros/VBoxContainer" unique_id=2102677008]
+layout_mode = 2
+theme = ExtResource("1_alc7i")
+text = "Inventário"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="TabContainer/Companheiros/VBoxContainer" unique_id=432754585]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_1d1o6")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Companheiros/VBoxContainer/Control" unique_id=819470966]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_right = -47.375977
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="GridContainer" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer" unique_id=57547389]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 8
+
+[node name="SlotItems" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=413657085 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems9" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=669082557 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems2" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1689113018 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems3" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=606374948 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems4" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1533538806 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems5" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=269169150 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems6" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1559330145 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems7" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=26235317 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems8" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=692032558 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems10" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=172248682 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems11" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1464488285 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems12" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=472554369 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems13" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=256097518 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems14" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1069070367 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems15" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1639286714 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems16" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1643970956 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems17" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1601752729 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems18" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2028377673 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems19" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1281143976 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems20" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=185708098 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems21" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1326330813 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems22" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1153780037 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems23" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1396812888 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems24" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=230882701 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems25" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1240559325 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems26" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=394153415 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems27" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1701906468 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems28" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1262249879 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems29" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2145642693 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems30" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=295473032 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems31" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1116681025 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems32" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1150657519 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems33" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1297413827 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems34" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=130734771 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems35" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=384050018 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems36" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1552311476 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems37" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=847788374 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems38" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=550973419 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems39" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1132353090 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems40" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=879363417 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems41" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1978748500 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems42" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1623316070 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems43" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=876990960 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems44" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1923101939 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems45" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=280457013 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems46" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=153043524 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems47" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=957616540 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems48" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1129497625 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems49" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1173306810 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems50" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=561542708 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems51" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=809608380 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems52" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=927999965 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems53" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=2548742 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems54" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=146818340 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems55" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=216131630 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems56" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=963847301 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems57" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1531737308 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems58" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=911171182 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems59" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1830837658 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems60" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1130742839 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems61" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1406250514 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems62" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1436882434 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems63" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1505550219 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems64" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1146462943 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems65" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1717009170 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems66" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1120876669 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems67" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=592966353 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems68" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1459104820 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems69" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=41144733 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems70" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=614946465 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems71" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=995382535 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SlotItems72" parent="TabContainer/Companheiros/VBoxContainer/Control/ScrollContainer/VBoxContainer" unique_id=1802619253 instance=ExtResource("3_3rt0j")]
+texture_filter = 1
+layout_mode = 2

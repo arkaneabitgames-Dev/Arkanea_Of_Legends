@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ItemEquipment" format=3 uid="uid://cmxul5utqnj0l"]
+
+[ext_resource type="Texture2D" uid="uid://db38ean7drku8" path="res://Assets/Sprites/EquipamentosTierI/Arma/sprite-1-28.png" id="1_dxu52"]
+[ext_resource type="Script" uid="uid://br0qtprkd3eud" path="res://Scripts/Data/ItemEquipment.gd" id="2_mbiy8"]
+
+[resource]
+script = ExtResource("2_mbiy8")
+id_animation = 3
+tipo = 2
+main_stat = 4
+secondary_stat_1 = 1
+secondary_stat_2 = 3
+main_min = 12
+main_max = 21
+sec1_min = 5
+sec1_max = 10
+sec2_min = 2
+sec2_max = 12
+upgrade_method = 0
+nome = "Adaga Comum"
+icon = ExtResource("1_dxu52")
+unique_id = "0"
+metadata/_custom_type_script = "uid://br0qtprkd3eud"

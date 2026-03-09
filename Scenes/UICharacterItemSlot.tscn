@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://r2ie661r2b4y"]
+
+[ext_resource type="Texture2D" uid="uid://dfxe7d1u714kt" path="res://Assets/ButtonBackgrounds/Highlight-Normal.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://cj6il36sjlqq6" path="res://Scenes/UIFrame.tscn" id="2"]
+
+[node name="UICharacterItemSlot" type="Control" unique_id=1500755830]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 60.0
+offset_bottom = 60.0
+
+[node name="UIFrame" parent="." unique_id=644978836 instance=ExtResource("2")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7294118)
+
+[node name="TextureRect" type="TextureRect" parent="UIFrame" unique_id=279654518]
+modulate = Color(0.38928655, 0.38928664, 0.38928658, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1")
+expand_mode = 1

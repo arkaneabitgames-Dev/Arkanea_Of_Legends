@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ScorePoint" format=3 uid="uid://divdamysgr64a"]
+
+[ext_resource type="Texture2D" uid="uid://c3m2c1njyqggc" path="res://Assets/Sprites/fc12.png" id="1_ci3f2"]
+[ext_resource type="Script" uid="uid://bcrjgm7yd7612" path="res://Scripts/Data/ScorePoint.gd" id="1_tj7hm"]
+
+[resource]
+script = ExtResource("1_tj7hm")
+score_type = 4
+icon = ExtResource("1_ci3f2")
+metadata/_custom_type_script = "uid://bcrjgm7yd7612"

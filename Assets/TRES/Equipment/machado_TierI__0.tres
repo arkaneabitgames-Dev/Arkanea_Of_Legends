@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemEquipment" format=3 uid="uid://cu7ewg6vlq1ya"]
+
+[ext_resource type="Texture2D" uid="uid://1304t06ao2qy" path="res://Assets/Sprites/EquipamentosTierI/Arma/sprite-8-1.png" id="1_dpchc"]
+[ext_resource type="Script" uid="uid://br0qtprkd3eud" path="res://Scripts/Data/ItemEquipment.gd" id="2_84gxe"]
+
+[resource]
+script = ExtResource("2_84gxe")
+id_animation = 2
+tipo = 2
+main_stat = 1
+secondary_stat_2 = 2
+main_min = 20
+main_max = 50
+sec1_min = 40
+sec1_max = 90
+sec2_min = 1
+sec2_max = 6
+upgrade_method = 0
+nome = "Machado Comum"
+icon = ExtResource("1_dpchc")
+metadata/_custom_type_script = "uid://br0qtprkd3eud"

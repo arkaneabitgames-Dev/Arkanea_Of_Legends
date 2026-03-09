@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemEquipment" format=3 uid="uid://1xar1fcunyut"]
+
+[ext_resource type="Texture2D" uid="uid://bnwgwm1bqcbis" path="res://Assets/Sprites/EquipamentosTierI/Arma/sprite-1-8.png" id="1_605hg"]
+[ext_resource type="Script" uid="uid://br0qtprkd3eud" path="res://Scripts/Data/ItemEquipment.gd" id="2_t2m2a"]
+
+[resource]
+script = ExtResource("2_t2m2a")
+id_animation = 1
+tipo = 2
+tier = 1
+secondary_stat_1 = 1
+secondary_stat_2 = 2
+main_min = 100
+main_max = 150
+sec1_min = 15
+sec1_max = 30
+sec2_min = 2
+sec2_max = 20
+upgrade_method = 0
+nome = "Espada Comum"
+icon = ExtResource("1_605hg")
+metadata/_custom_type_script = "uid://br0qtprkd3eud"
